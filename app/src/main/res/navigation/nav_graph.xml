@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigation"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.example.divinebeautyapp.fragments.SplashFragment"
+        android:label="fragment_splash"
+        tools:layout="@layout/fragment_splash" >
+        <action
+            android:id="@+id/action_splashFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_splashFragment_to_signInFragment"
+            app:destination="@id/signInFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/signInFragment"
+        android:name="com.example.divinebeautyapp.fragments.SignInFragment"
+        android:label="fragment_sign_in"
+        tools:layout="@layout/fragment_sign_in" >
+        <action
+            android:id="@+id/action_signInFragment_to_signUpFragment"
+            app:destination="@id/signUpFragment" />
+        <action
+            android:id="@+id/action_signInFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/signUpFragment"
+        android:name="com.example.divinebeautyapp.fragments.SignUpFragment"
+        android:label="fragment_sign_up"
+        tools:layout="@layout/fragment_sign_up" >
+        <action
+            android:id="@+id/action_signUpFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_signUpFragment_to_signInFragment"
+            app:destination="@id/signInFragment" />
+    </fragment>
+
+    <!-- Nuevo: Home como contenedor principal con bottom navigation -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.divinebeautyapp.fragments.HomeFragment"
+        android:label="fragment_home"
+        tools:layout="@layout/fragment_home" >
+        <action
+            android:id="@+id/action_homeFragment_to_signInFragment"
+            app:destination="@id/signInFragment"
+            app:popUpTo="@id/signInFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_homeFragment_to_reservationFragment"
+            app:destination="@id/reservationFragment" />
+    </fragment>
+
+    <!-- Nuevos fragmentos para las secciones principales -->
+    <fragment
+        android:id="@+id/catalogFragment"
+        android:name="com.example.divinebeautyapp.fragments.CatalogFragment"
+        android:label="Catálogo"
+        tools:layout="@layout/fragment_catalog" />
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="com.example.divinebeautyapp.fragments.DetailFragment"
+        android:label="Detalle"
+        tools:layout="@layout/fragment_detail" >
+        <argument
+            android:name="serviceName"
+            android:defaultValue="Servicio"
+            app:argType="string" />
+        <argument
+            android:name="serviceDuration"
+            android:defaultValue="60 min"
+            app:argType="string" />
+        <argument
+            android:name="servicePrice"
+            android:defaultValue="$50"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/reservationFragment"
+        android:name="com.example.divinebeautyapp.fragments.ReservationFragment"
+        android:label="Reserva"
+        tools:layout="@layout/fragment_reservation" >
+        <argument
+            android:name="selectedService"
+            android:defaultValue="Servicio General"
+            app:argType="string" />
+    </fragment>
+</navigation>

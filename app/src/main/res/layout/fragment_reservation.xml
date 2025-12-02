@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="20dp"
+    android:background="@color/color_background_pink"
+    tools:context=".fragments.ReservationFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/bg_reserva_card">
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/txtTitulo"
+            android:text="Reserva"
+            android:textColor="@color/color_text_gold"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="15dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Fecha -->
+        <TextView
+            android:text="Fecha"
+            android:textColor="@color/color_text_gold"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/txtFecha"
+            android:hint="Selecciona una fecha"
+            android:focusable="false"
+            android:clickable="true"
+            android:background="@drawable/bg_input_gold"
+            android:padding="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Hora -->
+        <TextView
+            android:text="Hora"
+            android:textColor="@color/color_text_gold"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/txtHora"
+            android:hint="Selecciona una hora"
+            android:focusable="false"
+            android:clickable="true"
+            android:background="@drawable/bg_input_gold"
+            android:padding="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Estilista -->
+        <TextView
+            android:text="Estilista"
+            android:textColor="@color/color_text_gold"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <Spinner
+            android:id="@+id/spEstilista"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_input_gold" />
+
+        <!-- BOTÓN RESERVAR -->
+        <Button
+            android:id="@+id/btnReservar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/bg_button_reserve"
+            android:text="Reservar"
+            android:textColor="@android:color/white"
+            app:tint="@color/color_button_reserve" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- SPINNER DE ESTILISTAS -->
+        <Spinner
+            android:id="@+id/spinnerEstilistas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:spinnerMode="dropdown" />
+
+        <!-- BOTÓN PARA FECHA -->
+        <Button
+            android:id="@+id/btnFecha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seleccionar fecha"
+            android:layout_marginTop="20dp" />
+
+        <!-- BOTÓN PARA HORA -->
+        <Button
+            android:id="@+id/btnHora"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seleccionar hora"
+            android:layout_marginTop="20dp" />
+
+        <!-- BOTÓN PARA CONFIRMAR RESERVA -->
+        <Button
+            android:id="@+id/btnConfirmarReserva"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Confirmar reserva"
+            android:layout_marginTop="30dp" />
+
+    </LinearLayout>
+
+
+</ScrollView>

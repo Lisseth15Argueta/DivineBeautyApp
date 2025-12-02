@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "714827499562",
+    "project_id": "divinebeautyapp",
+    "storage_bucket": "divinebeautyapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:714827499562:android:266a9e2fbb38cd191d9b53",
+        "android_client_info": {
+          "package_name": "com.example.divinebeautyapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAX5UO42R-1hRRm6r1L08RgUXz_cROGWEE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
